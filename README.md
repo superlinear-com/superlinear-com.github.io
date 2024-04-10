@@ -32,3 +32,6 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/deployment) for more details.
+
+
+The name "Superlinear" was carefully chosen to reflect our mission and values. In mathematics, "superlinear" describes a function that grows faster than a linear one, representing our ambition to deliver solutions that exceed expectations. We strive to empower businesses with cutting-edge AI software, driving growth and delivering exceptional results. Just as the term "superlinear" implies, we aim to go beyond the ordinary and deliver extraordinary outcomes.

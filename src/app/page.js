@@ -30,7 +30,7 @@ export default function Home() {
         <div className="z-10 m-8 mb-16 max-w-lg block text-lg">
           <p className="pb-4">Creating something truly exceptional requires a non-linear approach. That&apos;s where Superlinear® comes in.</p>
           <p className="pb-4">
-            We&apos;re a boutique consultancy that specialises in providing custom AI enhanced software to companies in New Zealand and around the world. With decades of experience working with cutting-edge tech and innovative companies, we have the strategies and skills to help your organisation thrive.
+            We&apos;re a boutique software development agency that specialises in providing custom <acronym title="Artificial Intelligence">AI</acronym> enhanced software to companies in New Zealand and around the world. With decades of experience working with cutting-edge tech and innovative companies, we excel at crafting quality software that truly adds value to your business.
           </p>
         </div>
       </div>
@@ -40,9 +40,60 @@ export default function Home() {
           <p className="pb-4 font-bold">Contact Us</p>
           <p className="pb-4">
             We&apos;d love to hear from you. If you&apos;re interested in working with us, or just want to find out more about what we do, please get in touch.
-            mail@superlinear.com
+            <br /><br /><a href="mailto:mail@superlinear.com">mail@superlinear.com</a> &middot; <a href="tel:+6498877448">+64 9 8877 448</a>
+
           </p>
         </div>
+      </div>
+
+      <div className="mb-32 grid text-center lg:mb-0 lg:grid-cols-1 lg:text-left">
+        <a
+          href="/ai-software-solutions"
+          className="group rounded-lg border border-transparent px-5 py-4 transition-colors hover:border-gray-300 hover:bg-gray-100 hover:dark:border-neutral-700 hover:dark:bg-neutral-800/30"
+        >
+          <h2 className={`mb-3 text-2xl font-semibold`}>
+            AI Solutions{' '}
+            <span className="inline-block transition-transform group-hover:translate-x-1 motion-reduce:transform-none">
+              -&gt;
+            </span>
+          </h2>
+          <p className={`m-0 max-w-[30ch] text-sm opacity-50`}>
+            Learn about what we do best; building AI software that helps your business.
+          </p>
+        </a>
+
+        <a
+          href="/about"
+          className="group rounded-lg border border-transparent px-5 py-4 transition-colors hover:border-gray-300 hover:bg-gray-100 hover:dark:border-neutral-700 hover:dark:bg-neutral-800 hover:dark:bg-opacity-30"
+        >
+          <h2 className={`mb-3 text-2xl font-semibold`}>
+            About{' '}
+            <span className="inline-block transition-transform group-hover:translate-x-1 motion-reduce:transform-none">
+              -&gt;
+            </span>
+          </h2>
+          <p className={`m-0 max-w-[30ch] text-sm opacity-50`}>
+            We&quot;ve worked with top companies in the New Zealand, Australia, the UK and around the world.
+          </p>
+        </a>
+
+        {/* <a
+          href="/ai-demos"
+          className="group rounded-lg border border-transparent px-5 py-4 transition-colors hover:border-gray-300 hover:bg-gray-100 hover:dark:border-neutral-700 hover:dark:bg-neutral-800/30"
+
+        >
+          <h2 className={`mb-3 text-2xl font-semibold`}>
+            AI Demos{' '}
+            <span className="inline-block transition-transform group-hover:translate-x-1 motion-reduce:transform-none">
+              -&gt;
+            </span>
+          </h2>
+          <p className={`m-0 max-w-[30ch] text-sm opacity-50`}>
+            See some of the AI software we&apos;ve built in action.
+          </p>
+        </a> */}
+
+
       </div>
 
     </main>
