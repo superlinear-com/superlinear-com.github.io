@@ -80,7 +80,7 @@ export default function Home() {
             To deploy AI enhanced software within your business, please get in touch.
           </p>
           <p className="p-4">
-            <a href="mailto:mail@superlinear.com">mail@superlinear.com</a> &middot; <a href="tel:+6498877448">+64 9 8877 448</a>
+            <a href="mailto:mail@superlinear.nz">mail@superlinear.nz</a> &middot; <a href="tel:+6498877448">+64 9 8877 448</a>
           </p>
         </div>
       </div>

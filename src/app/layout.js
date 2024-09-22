@@ -18,7 +18,7 @@ export default function RootLayout({ children }) {
       <body className={inter.className}>{children}
 
         <footer className="text-sm p-8 m-8 text-gray-700 max-w-4xl mx-auto">
-          <p className="p-2">© 2024 Superlinear, All rights reserved.  &middot; <a href="mailto:mail@superlinear.com">mail@superlinear.com</a> &middot; <a href="tel:+6498877448">+64 9 8877 448</a></p>
+          <p className="p-2">© 2024 Superlinear, All rights reserved.  &middot; <a href="mailto:mail@superlinear.nz">mail@superlinear.nz</a> &middot; <a href="tel:+6498877448">+64 9 8877 448</a></p>
           <p className="p-2">Superlinear® and the Superlinear device (
             <Image
               src="/superlinear.svg"
