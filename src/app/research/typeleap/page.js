@@ -47,7 +47,7 @@ export default function Home() {
                     </p>
 
                     <blockquote className="text-lg border-l-4 border-gray-300 pl-4 my-4 italic">
-                        &ldquo;TypeLeap is a groundbreaking advancement in user interface design.&rdquo;
+                        &ldquo;Neat Idea.&rdquo;
                     </blockquote>
 
                     <p className="pb-6">
@@ -70,21 +70,45 @@ export default function Home() {
                         <li>Productivity tools with intent-driven workflow optimization</li>
                     </ul>
 
-                    <div className="flex flex-col space-y-6 mt-8 mb-8">
-                        <a href="https://www.typeleap.com" target="_blank" rel="noopener noreferrer" className="px-4 py-2 bg-gray-200 text-gray-800 rounded-full hover:bg-gray-300 text-center text-sm inline-block max-w-xs mx-auto">
-                            Visit TypeLeap.com for Demo and Full Report
+                    <div className="flex flex-col space-y-4 pt-8">
+                        <a href="https://www.typeleap.com"
+                            className="relative px-6 py-2 group rounded-lg overflow-hidden inline-flex">
+                            <div className="absolute inset-0 bg-gradient-to-r from-blue-500/20 via-purple-500/20 to-pink-500/20 group-hover:from-blue-500/30 group-hover:via-purple-500/30 group-hover:to-pink-500/30 border border-white/10 rounded-lg"></div>
+                            <div className="absolute -inset-0.5 bg-gradient-to-r from-blue-500 via-purple-500 to-pink-500 rounded-lg blur opacity-20 group-hover:opacity-30 transition duration-1000 group-hover:duration-200 animate-tilt"></div>
+                            <span className="relative flex items-center">
+                                <svg className="w-4 h-4 mr-2" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M12 8L12 16M12 16L16 12M12 16L8 12" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+                                </svg>
+                                Visit TypeLeap.com for Demo and Full Report
+                            </span>
                         </a>
                         <p className="text-sm text-gray-600 dark:text-gray-400 italic">
                             Try the live demo where you can type phrases like &quot;apples are great&quot;, &quot;apples.com&quot;, &quot;what are apples?&quot;, or &quot;slice apples&quot; to see how TypeLeap detects different intents from your input.
                         </p>
                     </div>
 
-                    <div className="flex space-x-4 pt-4 mt-6">
-                        <Link href="/research" className="px-3 py-1 bg-gray-200 text-gray-800 rounded-full hover:bg-gray-300 text-sm">
-                            ← Back to Research
+                    <div className="flex space-x-4 pt-8 mt-6">
+                        <Link href="/research"
+                            className="relative px-6 py-2 group rounded-lg overflow-hidden">
+                            <div className="absolute inset-0 bg-gradient-to-r from-blue-500/20 via-purple-500/20 to-pink-500/20 group-hover:from-blue-500/30 group-hover:via-purple-500/30 group-hover:to-pink-500/30 border border-white/10 rounded-lg"></div>
+                            <div className="absolute -inset-0.5 bg-gradient-to-r from-blue-500 via-purple-500 to-pink-500 rounded-lg blur opacity-20 group-hover:opacity-30 transition duration-1000 group-hover:duration-200 animate-tilt"></div>
+                            <span className="relative flex items-center">
+                                <svg className="w-4 h-4 mr-2" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M19 12H5M5 12L12 19M5 12L12 5" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+                                </svg>
+                                Back to Research
+                            </span>
                         </Link>
-                        <a href="mailto:mail@superlinear.nz" className="px-3 py-1 bg-gray-200 text-gray-800 rounded-full hover:bg-gray-300 text-sm">
-                            Contact Us
+                        <a href="mailto:mail@superlinear.nz"
+                            className="relative px-6 py-2 group rounded-lg overflow-hidden">
+                            <div className="absolute inset-0 bg-gradient-to-r from-blue-500/20 via-purple-500/20 to-pink-500/20 group-hover:from-blue-500/30 group-hover:via-purple-500/30 group-hover:to-pink-500/30 border border-white/10 rounded-lg"></div>
+                            <div className="absolute -inset-0.5 bg-gradient-to-r from-blue-500 via-purple-500 to-pink-500 rounded-lg blur opacity-20 group-hover:opacity-30 transition duration-1000 group-hover:duration-200 animate-tilt"></div>
+                            <span className="relative flex items-center">
+                                <svg className="w-4 h-4 mr-2" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M12 16L12 8M12 8L8 12M12 8L16 12" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+                                </svg>
+                                Contact Us
+                            </span>
                         </a>
                     </div>
 

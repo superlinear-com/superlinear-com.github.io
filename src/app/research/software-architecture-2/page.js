@@ -159,13 +159,28 @@ export default function Home() {
                     </div>
 
                     <div className="flex space-x-4 pt-8 mt-6">
-                        <Link href="/research" className="px-3 py-1 bg-gray-200 text-gray-800 rounded-full hover:bg-gray-300 text-sm">
-                            ← Back to Research
+                        <Link href="/research" 
+                            className="relative px-6 py-2 group rounded-lg overflow-hidden">
+                            <div className="absolute inset-0 bg-gradient-to-r from-blue-500/20 via-purple-500/20 to-pink-500/20 group-hover:from-blue-500/30 group-hover:via-purple-500/30 group-hover:to-pink-500/30 border border-white/10 rounded-lg"></div>
+                            <div className="absolute -inset-0.5 bg-gradient-to-r from-blue-500 via-purple-500 to-pink-500 rounded-lg blur opacity-20 group-hover:opacity-30 transition duration-1000 group-hover:duration-200 animate-tilt"></div>
+                            <span className="relative flex items-center">
+                                <svg className="w-4 h-4 mr-2" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M19 12H5M5 12L12 19M5 12L12 5" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+                                </svg>
+                                Back to Research
+                            </span>
                         </Link>
-                        <a href="mailto:mail@superlinear.nz" className="px-3 py-1 bg-gray-200 text-gray-800 rounded-full hover:bg-gray-300 text-sm">
-                            contact us
+                        <a href="mailto:mail@superlinear.nz" 
+                            className="relative px-6 py-2 group rounded-lg overflow-hidden">
+                            <div className="absolute inset-0 bg-gradient-to-r from-blue-500/20 via-purple-500/20 to-pink-500/20 group-hover:from-blue-500/30 group-hover:via-purple-500/30 group-hover:to-pink-500/30 border border-white/10 rounded-lg"></div>
+                            <div className="absolute -inset-0.5 bg-gradient-to-r from-blue-500 via-purple-500 to-pink-500 rounded-lg blur opacity-20 group-hover:opacity-30 transition duration-1000 group-hover:duration-200 animate-tilt"></div>
+                            <span className="relative flex items-center">
+                                <svg className="w-4 h-4 mr-2" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M12 16L12 8M12 8L8 12M12 8L16 12" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+                                </svg>
+                                Contact Us
+                            </span>
                         </a>
-
                     </div>
 
                 </div>
