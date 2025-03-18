@@ -20,7 +20,7 @@ export default function Home() {
     inView('.section' , ({ target }) => {
     play();
     })
-  }, []);
+  }, [play]);
 
   return (
     <main className="flex min-h-screen flex-col items-center justify-between p-24">

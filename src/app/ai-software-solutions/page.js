@@ -146,12 +146,16 @@ export default function Home() {
           <h3 className="p-4 text-xl"><span className="font-bold">Additional Applications</span></h3>
 
           <p className="p-4">
-            These represent just some of the AI applications ready to deploy. We're here to discuss how these or other AI solutions might fit your specific business needs.
+            These represent just some of the AI applications ready to deploy. We&apos;re here to discuss how these or other AI solutions might fit your specific business needs.
             <br /><br />
             (And yes, we build AI chatbots too.)
           </p>
 
           <hr />
+
+          <p className="pb-6">
+            We&apos;re at the forefront of AI software development, helping businesses leverage cutting-edge AI technology to solve real-world problems.
+          </p>
 
           <p className="p-4">
             <a href="mailto:mail@superlinear.nz">mail@superlinear.nz</a> &middot; <a href="tel:+6498877448">+64 9 8877 448</a>

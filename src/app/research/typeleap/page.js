@@ -46,11 +46,13 @@ export default function Home() {
                         TypeLeap is an experimental framework that goes beyond autocomplete to create dynamic interfaces that anticipate user needs. Using Large Language Models (LLMs), TypeLeap detects user intent as they type and adapts the interface in real-time to provide a more intuitive experience.
                     </p>
 
-                    <div className="bg-gray-100 dark:bg-gray-800 p-6 rounded-lg mb-8">
-                        <p className="italic">
-                            "TypeLeap UIs detect your intent as you type, not just predict words. Using LLMs, TypeLeap understands what you want to do and dynamically adapts the interface in real-time."
-                        </p>
-                    </div>
+                    <blockquote className="text-lg border-l-4 border-gray-300 pl-4 my-4 italic">
+                        &ldquo;TypeLeap is a groundbreaking advancement in user interface design.&rdquo;
+                    </blockquote>
+
+                    <p className="pb-6">
+                        TypeLeap demonstrates how &ldquo;reactive intent&rdquo; UIs can &ldquo;read the user&apos;s mind&rdquo; and &ldquo;do the right thing&rdquo; in real-time as they type.
+                    </p>
 
                     <h4 className="text-xl font-bold pb-4">Key Innovations</h4>
                     <ul className="list-disc pl-6 pb-6 space-y-2">
@@ -73,7 +75,7 @@ export default function Home() {
                             Visit TypeLeap.com for Demo and Full Report
                         </a>
                         <p className="text-sm text-gray-600 dark:text-gray-400 italic">
-                            Try the live demo where you can type phrases like "apples are great", "apples.com", "what are apples?", or "slice apples" to see how TypeLeap detects different intents from your input.
+                            Try the live demo where you can type phrases like &quot;apples are great&quot;, &quot;apples.com&quot;, &quot;what are apples?&quot;, or &quot;slice apples&quot; to see how TypeLeap detects different intents from your input.
                         </p>
                     </div>
 

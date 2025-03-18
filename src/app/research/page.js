@@ -34,7 +34,11 @@ export default function Home() {
 
                     <h2 className="pb-4 text-2xl font-bold">Superlinear Research</h2>
 
-                    <p className="pb-4">At Superlinear, we believe in pushing the boundaries of what's possible with AI and software development. Our research efforts focus on practical applications of cutting-edge technologies to solve real-world problems.</p>
+                    <p className="pb-4">At Superlinear, we believe in pushing the boundaries of what&apos;s possible with AI and software development. Our research efforts focus on practical applications of cutting-edge technologies to solve real-world problems.</p>
+
+                    <p className="pb-6">
+                        We&apos;re excited to share our latest research on AI and software development. Our research team explores cutting-edge topics in artificial intelligence, software architecture, and human-AI collaboration.
+                    </p>
 
                     <div className="mt-8 space-y-12">
                         <div className="research-item">
