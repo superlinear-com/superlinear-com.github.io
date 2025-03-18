@@ -43,9 +43,11 @@ export default function Home() {
                     <div className="mt-8 space-y-12">
                         <div className="research-item">
                             <h3 className="text-xl font-bold pb-2">Software Architecture 2.0</h3>
-                            <h4 className="text-lg pb-4 italic">Software architecture in the age of AI Engineers</h4>
+
+                            <p className="pb-4">Your Codebase is a Monolith. AI is Coming for It.</p>
+                            <h4 className="text-lg pb-4 italic">Rearchitecting software for effective AI collaboration</h4>
                             <p className="pb-4">
-                                This research explores how traditional software architecture practices are evolving in response to AI-assisted development. We examine the changing roles of architects, new architectural patterns, and strategies for effective collaboration between human developers and AI systems.
+                                This research explores how the rise of AI coding assistants is challenging traditional monolithic software architectures. We analyze the limitations of current AI models, introduce principles for building AI-friendly codebases, and examine why strategic rewrites—historically discouraged—might now become critical to harnessing AI's full potential.
                             </p>
                             <a href="/research/software-architecture-2" className="text-blue-500 hover:underline">Read the full report →</a>
                         </div>

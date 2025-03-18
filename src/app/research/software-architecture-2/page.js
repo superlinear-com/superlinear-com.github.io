@@ -39,7 +39,6 @@ export default function Home() {
 
                     <div className="research-meta pb-8">
                         <p><strong>Published:</strong> March 2025</p>
-                        <p><strong>Authors:</strong> Superlinear Research Team</p>
                     </div>
 
                     <div className="article-content space-y-4">
@@ -155,14 +154,18 @@ export default function Home() {
                             Part Two coming soon: We&apos;ll explore concrete case studies and explore practical tooling and languages best suited for the AI-enhanced coding landscape.
                         </p>
                     </div>
+                    <div className="flex space-x-4 pt-8 mt-6">
+                        <p className="text-sm p-4"><strong>Authors:</strong> Eaden McKee, Superlinear Research Team</p>
+                    </div>
 
                     <div className="flex space-x-4 pt-8 mt-6">
                         <Link href="/research" className="px-3 py-1 bg-gray-200 text-gray-800 rounded-full hover:bg-gray-300 text-sm">
                             ← Back to Research
                         </Link>
                         <a href="mailto:mail@superlinear.nz" className="px-3 py-1 bg-gray-200 text-gray-800 rounded-full hover:bg-gray-300 text-sm">
-                            Request Full Report
+                            contact us
                         </a>
+
                     </div>
 
                 </div>
