@@ -47,7 +47,7 @@ export default function Home() {
                             <p className="pb-4">Your Codebase is a Monolith. AI is Coming for It.</p>
                             <h4 className="text-lg pb-4 italic">Rearchitecting software for effective AI collaboration</h4>
                             <p className="pb-4">
-                                This research explores how the rise of AI coding assistants is challenging traditional monolithic software architectures. We analyze the limitations of current AI models, introduce principles for building AI-friendly codebases, and examine why strategic rewrites—historically discouraged—might now become critical to harnessing AI's full potential.
+                                This research explores how the rise of AI coding assistants is challenging traditional monolithic software architectures. We analyze the limitations of current AI models, introduce principles for building AI-friendly codebases, and examine why strategic rewrites—historically discouraged—might now become critical to harnessing AI&apos;s full potential.
                             </p>
                             <a href="/research/software-architecture-2" className="text-blue-500 hover:underline">Read the full report →</a>
                         </div>
