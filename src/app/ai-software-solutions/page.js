@@ -33,56 +33,123 @@ export default function Home() {
 
       <div className="relative flex place-items-center before:absolute before:h-[300px] before:w-[480px] before:-translate-x-1/2 before:rounded-full before:bg-gradient-radial before:from-white before:to-transparent before:blur-2xl before:content-[''] after:absolute after:-z-20 after:h-[180px] after:w-[240px] after:translate-x-1/3 after:bg-gradient-conic after:from-sky-200 after:via-blue-200 after:blur-2xl after:content-[''] before:dark:bg-gradient-to-br before:dark:from-transparent before:dark:to-blue-700 before:dark:opacity-10 after:dark:from-sky-900 after:dark:via-[#0141ff] after:dark:opacity-40 before:lg:h-[360px]">
         <div className="z-10 m-8 mb-16 max-w-lg block text-lg">
-          <p className="pb-4 p-4">
-            <b>We&apos;re ready to roll.</b> With existing technology, you can deploy AI enhanced software within your business today.
-          </p>
+          <h2 className="p-4 pt-8 text-2xl font-bold">
+            Transform Your Business with AI
+          </h2>
 
           <p className="p-4">
-            With our focus on <acronym title="Large Language Model">LLM technology</acronym> we can help you integrate with <a href="https://platform.openai.com">OpenAI</a> or other cloud based services.
+            Using current AI technology, your business can implement intelligent automation and enhanced capabilities today. We focus on Large Language Model (LLM) technology and help integrate with OpenAI and other cloud-based AI services.
           </p>
 
           <h2 className="p-4 pt-8 text-2xl font-bold">
-            AI Technology Use Cases & Inspiration
+            AI Capabilities & Use Cases
           </h2>
 
-          <p className="p-4">We want you to know that we&apos;re here to provide practical solutions using AI, below are a couple of examples of what can be deployed right now.</p>
+          <p className="p-4">Here are key areas where AI can deliver practical results:</p>
 
-          <h3 className="p-4 text-xl"><span className="font-bold">Semantic Search</span>: Harness the Power of Understanding</h3>
+          <h3 className="p-4 text-xl"><span className="font-bold">AI Agent Automation</span></h3>
 
           <p className="p-4">
-            While a lot of search engines are based on keywords, semantic search goes beyond keyword matching to understand the intent and context behind search queries.
-            This has become possible with the advent of large language models.
-
+            AI agents are intelligent digital workers that can:
             <br /><br />
-            Semantic search takes search terms, splits them up into tokens (like words or phrases), and turns those tokens into vectors (math numbers) which the Large Language Model
-            then analyzes to grasp the deep meaning of your words, allowing it to match your query with the most relevant information or answers by <b><i>comparing meaning</i></b>.
-
-            <br /><br />
-            This basic building block is one powerful tool in the AI toolbox.
+            • Handle customer inquiries autonomously
+            <br />
+            • Automate data processing between systems
+            <br />
+            • Manage tasks and optimize workflows
+            <br />
+            • Learn from interactions to improve over time
           </p>
 
           <hr />
 
-          <h3 className="p-4 text-xl"><span className="font-bold">Unstructured to Structured Data</span>: Unlock the full potential</h3>
+          <h3 className="p-4 text-xl"><span className="font-bold">AI-Enhanced Developer Tools</span></h3>
 
           <p className="p-4">
-            While handling vast amounts of data, businesses often encounter a mix of unstructured information - like emails,
-            social media interactions, and documents that traditional databases can&apos;t easily organize or understand.
+            AI tools for development teams that provide:
             <br /><br />
-            Large Language Models meticulously analyze unstructured data, identifying key elements, themes, and patterns.
-
-            It can then organize these insights into structured formats - such as tables or databases - that are easily searchable and analyzable.
+            • Code completion and generation assistance
             <br />
+            • Debugging and error detection support
             <br />
-            We can provide software which goes beyond what LLMs can do out of the box, by integrating with your existing data sources and mixing AI with good old fashioned software engineering.
-
+            • Context-aware documentation and reference
+            <br />
+            • Knowledge and skill development resources
           </p>
 
           <hr />
 
-          <h3 className="p-4 text-xl"><span className="font-bold">And the rest...</span></h3>
-          <p className="p-4">The above are just two practical examples of what&apos;s now possible, but <i>&quot;that&apos;s not all!&quot;</i></p>
-          <p className="p-4">We&apos;re happy to have a chat about what AI can do for you, whether it&apos;s something from the above or one of many other use cases.<br /><br /> <i>( Yes, if you want an AI chatbot, you can talk to us about that as well! )</i></p>
+          <h3 className="p-4 text-xl"><span className="font-bold">RAG Search Systems</span></h3>
+
+          <p className="p-4">
+            Retrieval-Augmented Generation search capabilities that:
+            <br /><br />
+            • Understand query meaning beyond keywords
+            <br />
+            • Connect to various knowledge sources
+            <br />
+            • Generate summaries and direct answers
+            <br />
+            • Adapt to evolving information needs
+          </p>
+
+          <hr />
+
+          <h3 className="p-4 text-xl"><span className="font-bold">AI-first UX Consulting</span></h3>
+
+          <p className="p-4">
+            Reimagining user experience with AI integration:
+            <br /><br />
+            • AI-powered interface design principles
+            <br />
+            • Contextual personalization strategies
+            <br />
+            • Predictive and adaptive interactions
+            <br />
+            • Ethical AI implementation in user workflows
+          </p>
+
+          <hr />
+
+          <h3 className="p-4 text-xl"><span className="font-bold">LLM Operations</span></h3>
+
+          <p className="p-4">
+            Infrastructure and operations for AI systems:
+            <br /><br />
+            • Deployment and management solutions
+            <br />
+            • Performance monitoring and optimization
+            <br />
+            • Scalability and reliability planning
+            <br />
+            • Security and governance frameworks
+          </p>
+
+          <hr />
+
+          <h3 className="p-4 text-xl"><span className="font-bold">AI Voice Interfaces</span></h3>
+
+          <p className="p-4">
+            Voice technology applications including:
+            <br /><br />
+            • Voice-activated assistants and controls
+            <br />
+            • Hands-free workflow automation
+            <br />
+            • Accessibility enhancements
+            <br />
+            • Natural language interaction systems
+          </p>
+
+          <hr />
+
+          <h3 className="p-4 text-xl"><span className="font-bold">Additional Applications</span></h3>
+
+          <p className="p-4">
+            These represent just some of the AI applications ready to deploy. We're here to discuss how these or other AI solutions might fit your specific business needs.
+            <br /><br />
+            (And yes, we build AI chatbots too.)
+          </p>
 
           <hr />
 
@@ -156,7 +223,7 @@ export default function Home() {
           </p>
         </a> */}
 
-        {/* <a
+        {/* <
           href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
           className="group rounded-lg border border-transparent px-5 py-4 transition-colors hover:border-gray-300 hover:bg-gray-100 hover:dark:border-neutral-700 hover:dark:bg-neutral-800/30"
           target="_blank"
