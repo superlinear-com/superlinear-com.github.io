@@ -36,4 +36,4 @@ In a large, tangled codebase, that turns into familiar problems:
 
 The math is shifting a bit now. Not for a big-bang rewrite, which still carries all the usual risks of losing years of bug fixes, but for gradual re-architecture — peeling domains out of a monolith into smaller modules with hard boundaries and fast tests, using agents to help do the grunt work. If cleaning up a messy boundary means both your team and your tooling can move faster on it for the next few years, the trade-off starts to look much more reasonable.
 
-*Follow-up (December 2026):* [[the-clone-era|The Clone Era]] — on how those Rust rewrites actually played out, rewriting libraries, and why cloud is next.
+*Follow-up (December 2026):* [[rewrites-all-the-way-down|Rewrites all the way down]] — apps, libraries, and why cloud infrastructure is next.

@@ -6,7 +6,7 @@ I'm [[about|Eaden McKee]], based in Auckland. **Superlinear** is where I put my 
 
 Most of what's written here comes from trying to get models to do useful work without breaking once real people use them — checking outputs against [[golden-set|real test cases]], keeping retrieval grounded, and designing on the assumption that [[prompt-injection|anything a model reads]] might try to steer it.
 
-<aside class="callout" aria-label="Latest writing"><p class="eyebrow">Latest writing</p><p>[[the-clone-era|The Clone Era]] *(December 2026)* — a follow-up to [[architecture-2|Software Architecture 2.0]] on "clean room" Rust rewrites, concrete code, [[lean-proofs|Lean proofs]], and why cloud is next.</p></aside>
+<aside class="callout" aria-label="Latest writing"><p class="eyebrow">Latest writing</p><p>[[rewrites-all-the-way-down|Rewrites all the way down]] *(December 2026)* — apps, libraries, and why cloud infrastructure is next. A follow-up to [[architecture-2|Software Architecture 2.0]] on "clean room" Rust clones, concrete code, and [[lean-proofs|Lean proofs]].</p></aside>
 
 ## Projects
 
