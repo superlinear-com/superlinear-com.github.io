@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+N:McKee;Eaden;;;
+FN:Eaden McKee
+ORG:Superlinear
+TITLE:Applied AI
+EMAIL;type=INTERNET;type=WORK;type=pref:eaden@superlinear.nz
+URL:https://www.superlinear.nz
+ADR;type=WORK:;;;Auckland;;;New Zealand
+END:VCARD

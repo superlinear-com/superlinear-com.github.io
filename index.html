@@ -1,357 +1,44 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-NZ">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Superlinear™ — Applied AI · Eaden McKee</title>
-<meta name="description" content="Superlinear™ — Eaden McKee, Applied AI specialist in Aotearoa New Zealand. LLM systems, AI strategy, and rabbit-hole conversations for small, medium, and large businesses." />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Superlinear — applied AI, Auckland</title>
+<meta name="description" content="Notes and projects on building with large language models, AI safety, and New Zealand regulation, by Eaden McKee in Auckland.">
+<link rel="canonical" href="https://www.superlinear.nz/">
+<meta property="og:title" content="Superlinear — applied AI, Auckland">
+<meta property="og:description" content="Notes and projects on building with large language models, AI safety, and New Zealand regulation, by Eaden McKee in Auckland.">
+<meta name="theme-color" content="#dfded9">
+<link rel="icon" href="/logo.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400;1,700&display=swap">
+<link rel="stylesheet" href="/assets/site.css?v=f1469b82">
 </head>
-<body>
+<body class="home">
+<div class="wrap">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="top"><nav class="sections" aria-label="Sections"><a href="/about/" class="to-about">about</a><a href="/research/" class="to-research">research</a><a href="/safety/" class="to-safety">safety</a><a href="/regulation/" class="to-regulation">regulation</a><a href="/glossary/" class="to-glossary">glossary</a><a href="/contact/" class="to-contact">contact</a></nav></header>
+<main id="main">
+<article>
+<div class="logo" role="img" aria-label="The Superlinear mark"><svg class="l" viewBox="0 0 1004 1085" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="0.2" y2="1"><stop offset="0" class="g1"/><stop offset=".25" class="g2"/><stop offset=".5" class="g3"/><stop offset=".75" class="g4"/><stop offset="1" class="g5"/></linearGradient></defs><path class="base" fill-rule="evenodd" d="m 444,113 c 50,-6 100,-5 148,4 -29,83 -83,201 -180,343 -78,115 -185,246 -331,384 -32,-56 -54,-118 -62,-186 -34,-268 157,-512 425,-545 z m 545,548 c -28,216 -199,394 -425,422 -160,20 -312,-40 -415,-149 163,-102 308,-166 430,-207 218,-73 362,-70 410,-66 z m -907,277 826,-622 c 48,68 81,148 92,237 3,27 4,54 4,80 -52,-6 -400,-32 -920,307 z m -80,22 987,-745 C 904,109 787,33 654,0 c -8,53 -89,466 -654,957 z"/><path class="glow" fill-rule="evenodd" fill="url(#lg)" d="m 444,113 c 50,-6 100,-5 148,4 -29,83 -83,201 -180,343 -78,115 -185,246 -331,384 -32,-56 -54,-118 -62,-186 -34,-268 157,-512 425,-545 z m 545,548 c -28,216 -199,394 -425,422 -160,20 -312,-40 -415,-149 163,-102 308,-166 430,-207 218,-73 362,-70 410,-66 z m -907,277 826,-622 c 48,68 81,148 92,237 3,27 4,54 4,80 -52,-6 -400,-32 -920,307 z m -80,22 987,-745 C 904,109 787,33 654,0 c -8,53 -89,466 -654,957 z"/></svg></div><h1 class="word">superlinear</h1>
+<p>I’m <a href="/about/" class="to-site" title="About the author.">Eaden McKee</a>, based in Auckland. <strong>Superlinear</strong> is where I put my notes and side projects around large language models. I don’t take client work.</p>
+<p>Most of what’s written here comes from trying to get models to do useful work without breaking once real people use them — checking outputs against <a href="/glossary/golden-set/" class="to-glossary" title="Real inputs with known-good outputs, used to score every change.">real test cases</a>, keeping retrieval grounded, and designing on the assumption that <a href="/safety/prompt-injection/" class="to-safety" title="Any text a model reads may try to command it. Design as if it will.">anything a model reads</a> might try to steer it.</p>
+<h2>Projects</h2>
+<ul class="list" role="list"><li><a href="/research/metadata-nz/" class="to-research" title="An independent metadata catalogue of nearly 80,000 New Zealand open datasets, with a read-only MCP server.">metadata.nz</a> — an independent catalogue of nearly 80,000 New Zealand open datasets from 194 portals, with a read-only MCP server for agents.</li><li><a href="/research/zelm/" class="to-research" title="AI part design on an exact CAD kernel, where every output is checked before it is believed.">Zelm</a> — an AI CAD designer for 3-axis CNC parts, backed by an exact geometry kernel so the model can’t fudge measurements.</li><li><a href="/research/rmrfbench/" class="to-research" title="A benchmark of how often an AI agent with a root shell destroys the server on a routine deletion task.">RMRFBench</a> — a benchmark checking how often an agent with a root shell wrecks a server on an ordinary deletion ticket.</li><li><a href="/research/typeleap/" class="to-research" title="Predicting user intent between keystrokes rather than autocompleting words.">TypeLeap</a> — an interface prototype from March 2025 that guesses the action you want before you press enter.</li></ul>
+<h2>Notes</h2>
+<p>Browse by topic below, or start with <a href="/research/" class="to-research" title="Notes on building with language models.">research</a>, <a href="/safety/" class="to-safety" title="Practical risks when deploying AI systems and how to limit them.">safety</a>, <a href="/regulation/" class="to-regulation" title="How existing New Zealand law and public guidance apply to AI systems (as at November 2026).">New Zealand regulation</a>, or the <a href="/glossary/" class="to-glossary" title="Short definitions of the terms used on this site.">glossary</a>.</p>
+<dl class="contents">
+<dt><a href="/research/" class="to-research">Research</a></dt><dd><a href="/research/metadata-nz/" class="to-research" title="An independent metadata catalogue of nearly 80,000 New Zealand open datasets, with a read-only MCP server.">metadata.nz</a><span class="sep"> · </span><a href="/research/rmrfbench/" class="to-research" title="A benchmark of how often an AI agent with a root shell destroys the server on a routine deletion task.">RMRFBench</a><span class="sep"> · </span><a href="/research/zelm/" class="to-research" title="AI part design on an exact CAD kernel, where every output is checked before it is believed.">Zelm</a><span class="sep"> · </span><a href="/research/architecture-2/" class="to-research" title="Why small modules, strong static tooling, and fast tests matter more when AI agents work in your repo.">Software Architecture 2.0</a><span class="sep"> · </span><a href="/research/the-clone-era/" class="to-research" title="&quot;Clean room&quot; Rust clones of Photoshop and CAD tools, why incumbents struggle to self-disrupt, rewriting libraries, and why AWS is just software.">The Clone Era</a><span class="sep"> · </span><a href="/research/typeleap/" class="to-research" title="Predicting user intent between keystrokes rather than autocompleting words.">TypeLeap</a><span class="sep"> · </span><a href="/research/verify-dont-trust/" class="to-research" title="Checking model outputs with independent code, and refusing cleanly instead of guessing.">Verify, don’t trust</a><span class="sep"> · </span><a href="/research/lean-proofs/" class="to-research" title="Using Lean 4 and tools like Google&#39;s Anneal to formally verify Rust code with coding agents.">Lean proofs</a><span class="sep"> · </span><a href="/research/loop-engineering/" class="to-research" title="Iterating with a coding agent against a fixed corpus and deterministic checks.">Loop engineering</a><span class="sep"> · </span><a href="/research/bounded-agents/" class="to-research" title="Putting limits, narrow permissions, and traces around agent loops.">Bounded agents</a><span class="sep"> · </span><a href="/research/small-prompts/" class="to-research" title="Keeping prompts short, versioned, and tested instead of letting them bloat.">Small prompts</a><span class="sep"> · </span><a href="/research/recall-before-reasoning/" class="to-research" title="Why most RAG failures happen in retrieval before the model ever runs.">Recall before reasoning</a></dd>
+<dt><a href="/safety/" class="to-safety">Safety</a></dt><dd><a href="/research/rmrfbench/" class="to-research" title="A benchmark of how often an AI agent with a root shell destroys the server on a routine deletion task.">RMRFBench</a><span class="sep"> · </span><a href="/safety/prompt-injection/" class="to-safety" title="Any text a model reads may try to command it. Design as if it will.">Prompt injection</a><span class="sep"> · </span><a href="/safety/data-boundaries/" class="to-safety" title="Map what leaves, where it is kept, and who can read it, before the model sees anything.">Data boundaries</a><span class="sep"> · </span><a href="/safety/human-oversight/" class="to-safety" title="A human in the loop must have the time, information, and authority to say no.">Human oversight</a><span class="sep"> · </span><a href="/safety/red-teaming/" class="to-safety" title="Attack your own system on purpose, then keep the attacks as tests.">Red-teaming</a><span class="sep"> · </span><a href="/safety/frontier/" class="to-safety" title="The field-wide questions of alignment and misuse, and what a builder can sensibly do about them.">Frontier risk</a></dd>
+<dt><a href="/regulation/" class="to-regulation">Regulation</a></dt><dd><a href="/regulation/ai-strategy/" class="to-regulation" title="New Zealand&#39;s first AI strategy and its voluntary business guidance, July 2025.">The national strategy</a><span class="sep"> · </span><a href="/regulation/privacy-act/" class="to-regulation" title="The Privacy Act 2020 applies to training data, prompts, and outputs alike. IPP 3A took effect on 1 May 2026.">The Privacy Act</a><span class="sep"> · </span><a href="/regulation/biometrics/" class="to-regulation" title="The Biometric Processing Privacy Code 2025 sets binding rules for automated biometric processing.">The biometrics code</a><span class="sep"> · </span><a href="/regulation/public-sector/" class="to-regulation" title="The Algorithm Charter (2020) and the Public Service AI Framework (2025) set expectations for government AI.">The public sector</a><span class="sep"> · </span><a href="/regulation/existing-law/" class="to-regulation" title="Consumer, human rights, and harmful-communications law apply to AI systems as to any other.">Existing law</a><span class="sep"> · </span><a href="/regulation/abroad/" class="to-regulation" title="Foreign AI law, the EU AI Act above all, can reach New Zealand products sold overseas.">Law abroad</a></dd>
+<dt><a href="/glossary/" class="to-glossary">Glossary</a></dt><dd><a href="/glossary/agent/" class="to-glossary" title="A loop in which a model chooses tool calls until a goal is met.">Agent</a><span class="sep"> · </span><a href="/glossary/context-window/" class="to-glossary" title="The text a model can attend to at once.">Context window</a><span class="sep"> · </span><a href="/glossary/embedding/" class="to-glossary" title="A vector that places similar meanings close together.">Embedding</a><span class="sep"> · </span><a href="/glossary/golden-set/" class="to-glossary" title="Real inputs with known-good outputs, used to score every change.">Golden set</a><span class="sep"> · </span><a href="/glossary/guardrail/" class="to-glossary" title="A check that blocks, redacts, or redirects around the model.">Guardrail</a><span class="sep"> · </span><a href="/glossary/hallucination/" class="to-glossary" title="Fluent output unsupported by fact or source.">Hallucination</a><span class="sep"> · </span><a href="/glossary/hybrid-search/" class="to-glossary" title="Lexical and vector search together, merged.">Hybrid search</a><span class="sep"> · </span><a href="/glossary/llm/" class="to-glossary" title="A neural network trained to predict text, now able to write, reason, and call tools.">Large language model</a><span class="sep"> · </span><a href="/glossary/prompt/" class="to-glossary" title="The instructions and evidence handed to a model.">Prompt</a><span class="sep"> · </span><a href="/glossary/rag/" class="to-glossary" title="Fetching relevant documents first, then answering from them.">Retrieval-augmented generation</a><span class="sep"> · </span><a href="/glossary/tool-use/" class="to-glossary" title="A model calling functions by emitting structured requests.">Tool use</a></dd>
+</dl>
 
-<!-- ============ Loader ============ -->
-<div id="loader">
-  <svg viewBox="0 0 1004 1084.8925" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-    <path d="m 444,113 c 50,-6 100,-5 148,4 -29,83 -83,201 -180,343 -78,115 -185,246 -331,384 -32,-56 -54,-118 -62,-186 -34,-268 157,-512 425,-545 z m 545,548 c -28,216 -199,394 -425,422 -160,20 -312,-40 -415,-149 163,-102 308,-166 430,-207 218,-73 362,-70 410,-66 z m -907,277 826,-622 c 48,68 81,148 92,237 3,27 4,54 4,80 -52,-6 -400,-32 -920,307 z m -80,22 987,-745 C 904,109 787,33 654,0 c -8,53 -89,466 -654,957 z"/>
-  </svg>
-  <div class="load-readout">
-    <span>INITIALISING SIGNAL</span>
-    <span class="pct" id="load-pct">000</span>
-    <span>%</span>
-  </div>
-</div>
-
-<!-- ============ Canvases / chrome ============ -->
-<canvas id="bg" aria-hidden="true"></canvas>
-<canvas id="fg-fx" aria-hidden="true"></canvas>
-<div class="grid-overlay" aria-hidden="true"></div>
-<div class="scan" aria-hidden="true"></div>
-<div class="vignette" aria-hidden="true"></div>
-
-<div class="scroll-progress" aria-hidden="true"><span></span></div>
-
-<!-- Custom cursor -->
-<div class="cursor-dot" aria-hidden="true"></div>
-<div class="cursor-ring" aria-hidden="true">
-  <svg class="cursor-mail" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-    <rect x="2.5" y="6" width="14" height="10" rx="1.4" stroke="currentColor" stroke-width="1.4"/>
-    <path d="M3 6.8 L9.5 11.6 L16 6.8" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-    <g class="arr">
-      <path d="M14 9 L22 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
-      <path d="M22 4 L17 4 M22 4 L22 9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-    </g>
-  </svg>
-</div>
-
-<!-- ============ Top bar ============ -->
-<header class="topbar">
-  <div class="left">
-    <a href="#top" class="mark" data-cursor="hover" aria-label="Superlinear">
-      <svg viewBox="0 0 1004 1084.8925" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-        <path fill="currentColor" fill-rule="evenodd" clip-rule="evenodd" d="m 444,113 c 50,-6 100,-5 148,4 -29,83 -83,201 -180,343 -78,115 -185,246 -331,384 -32,-56 -54,-118 -62,-186 -34,-268 157,-512 425,-545 z m 545,548 c -28,216 -199,394 -425,422 -160,20 -312,-40 -415,-149 163,-102 308,-166 430,-207 218,-73 362,-70 410,-66 z m -907,277 826,-622 c 48,68 81,148 92,237 3,27 4,54 4,80 -52,-6 -400,-32 -920,307 z m -80,22 987,-745 C 904,109 787,33 654,0 c -8,53 -89,466 -654,957 z"/>
-      </svg>
-      <span>SUPERLINEAR™</span>
-    </a>
-    <span class="clock-2" id="utc-clock">— UTC</span>
-  </div>
-  <div class="right">
-    <span class="status"><span class="dot"></span><span id="status-text">AVAILABLE FOR A CHAT</span></span>
-    <span class="ip">36.85° S · 174.76° E</span>
-    <span id="nz-clock">— NZST</span>
-  </div>
-</header>
-
-<main id="top">
-
-<!-- ============ Hero ============ -->
-<section class="hero" id="hero">
-  <div class="hero-stage">
-    <div class="logo-wrap intro" data-cursor="hover" role="img" aria-label="Superlinear mark">
-      <div class="logo-beams" aria-hidden="true">
-        <span></span><span></span><span></span><span></span><span></span><span></span><span></span>
-      </div>
-      <div class="logo-rings" aria-hidden="true"><span></span><span></span><span></span></div>
-      <div class="logo-3d">
-        <svg id="logo-svg" viewBox="0 0 1004 1084.8925" xmlns="http://www.w3.org/2000/svg">
-          <defs>
-            <linearGradient id="logoGrad" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0%"  stop-color="oklch(0.92 0.16 30)"/>
-              <stop offset="20%" stop-color="oklch(0.88 0.18 60)"/>
-              <stop offset="42%" stop-color="oklch(0.92 0.16 130)"/>
-              <stop offset="62%" stop-color="oklch(0.88 0.18 200)"/>
-              <stop offset="82%" stop-color="oklch(0.78 0.22 280)"/>
-              <stop offset="100%" stop-color="oklch(0.78 0.22 330)"/>
-            </linearGradient>
-          </defs>
-          <path fill-rule="evenodd" clip-rule="evenodd" d="m 444,113 c 50,-6 100,-5 148,4 -29,83 -83,201 -180,343 -78,115 -185,246 -331,384 -32,-56 -54,-118 -62,-186 -34,-268 157,-512 425,-545 z m 545,548 c -28,216 -199,394 -425,422 -160,20 -312,-40 -415,-149 163,-102 308,-166 430,-207 218,-73 362,-70 410,-66 z m -907,277 826,-622 c 48,68 81,148 92,237 3,27 4,54 4,80 -52,-6 -400,-32 -920,307 z m -80,22 987,-745 C 904,109 787,33 654,0 c -8,53 -89,466 -654,957 z"/>
-        </svg>
-      </div>
-      <div class="logo-orbit" aria-hidden="true"></div>
-      <div class="logo-orbit b" aria-hidden="true"></div>
-      <div class="logo-shock" aria-hidden="true">
-        <span></span><span></span><span></span>
-      </div>
-    </div>
-
-    <h1 class="wordmark" data-text="SUPERLINEAR" aria-label="Superlinear"></h1>
-
-    <div class="tagline">
-      <span>APPLIED&nbsp;AI</span><span class="sep">·</span>
-      <span><em>LLM</em>&nbsp;SYSTEMS</span><span class="sep">·</span>
-      <span>AOTEAROA</span>
-    </div>
-
-    <p class="subhead reveal">
-      A one-person studio run by <span class="accent">Eaden McKee</span> — for businesses
-      who want to do something interesting with large language models, and a sharp pair
-      of eyes on what's actually worth building.
-    </p>
-  </div>
-
-  <div class="readouts">
-    <div class="readout"><span class="k">Operator</span><span class="v">Eaden McKee</span></div>
-    <div class="readout"><span class="k">Discipline</span><span class="v">Applied AI · LLM Engineering</span></div>
-    <div class="readout"><span class="k">Location</span><span class="v">Tāmaki Makaurau · Auckland</span></div>
-    <div class="readout"><span class="k">Signal</span><span class="v pulse">Live</span></div>
-  </div>
-</section>
-
-<!-- ============ 01 · Operator ============ -->
-<section class="block" id="operator">
-  <div class="sec-head">
-    <span class="num">01</span><span>Operator</span><span class="rule"></span><span>Who you'd actually be emailing</span>
-  </div>
-  <h2 class="sec-title reveal">The operator <span class="grad">behind the signal.</span></h2>
-  <p class="lede reveal" style="margin-bottom: 64px;">Hi — I'm Eaden. I've spent the last few years going deep on large language models: how to design them into products, how to make them reliable, and how to tell the genuinely useful from the hype.</p>
-
-  <div class="operator">
-    <div class="bio reveal">
-      <p>I currently work as an <strong>AI specialist at a top-10 New Zealand company</strong>. That role is my day job, and it's where my contracted hours live.</p>
-      <p><strong>Superlinear™</strong> is the studio name I've used for years for everything outside that — writing, prototypes, public talks, and chats with people trying to figure out where AI fits in their world.</p>
-      <p>I have an unreasonable patience for explaining things from first principles, and a fairly low tolerance for <em>hype dressed up as strategy</em>.</p>
-    </div>
-
-    <aside class="id-card reveal">
-      <div class="id-label">Operator file · EAD-MCK-01</div>
-      <div class="id-row"><span class="k">Name</span><span class="v">Eaden McKee</span></div>
-      <div class="id-row"><span class="k">Role</span><span class="v">Founder, Superlinear™</span></div>
-      <div class="id-row"><span class="k">Since</span><span class="v">2015</span></div>
-      <div class="id-row"><span class="k">Stack</span><span class="v">LLMs · RAG · Evals</span></div>
-      <div class="id-row"><span class="k">Latitude</span><span class="v">36.85° S</span></div>
-      <div class="id-row"><span class="k">Open to</span><span class="v">Conversation</span></div>
-      <div class="id-row"><span class="k">Closed to</span><span class="v amber">Contracts</span></div>
-    </aside>
-  </div>
-</section>
-
-<!-- ============ 02 · Capabilities ============ -->
-<section class="block" id="capabilities">
-  <div class="sec-head">
-    <span class="num">02</span><span>Practice</span><span class="rule"></span><span>What I actually know about</span>
-  </div>
-  <h2 class="sec-title reveal">Applied AI, <span class="grad">not theatre.</span></h2>
-  <p class="lede reveal" style="margin-bottom: 64px;">Six areas where I can almost always shorten your path — whether you ship the work or just walk away with a clearer map of the territory.</p>
-
-  <div class="cyl-stage reveal">
-    <div class="cyl-wrap">
-      <div class="cyl" id="cyl">
-        <article class="cap" style="--i:0">
-          <span class="cap-num">/ 01</span>
-          <h3>LLM systems<br/>that survive contact with users.</h3>
-          <p>Designing the architecture around a model — prompts, retrieval, tools, fallbacks, evals — so it behaves the same on Tuesday as it did in the demo.</p>
-          <div class="tags"><span class="tag">RAG</span><span class="tag">Agents</span><span class="tag">Tool use</span><span class="tag">Evals</span></div>
-        </article>
-        <article class="cap" style="--i:1">
-          <span class="cap-num">/ 02</span>
-          <h3>AI strategy<br/>without the snake oil.</h3>
-          <p>A short, honest conversation about where AI will actually move the needle for your business — and where it absolutely won't. Usually saves more than it costs.</p>
-          <div class="tags"><span class="tag">Roadmaps</span><span class="tag">Build vs buy</span><span class="tag">Risk</span></div>
-        </article>
-        <article class="cap" style="--i:2">
-          <span class="cap-num">/ 03</span>
-          <h3>Prototype<br/>to production.</h3>
-          <p>The journey from "this notebook is amazing" to "this is in front of customers at 3am" — observability, guardrails, latency, the things that bite.</p>
-          <div class="tags"><span class="tag">Reliability</span><span class="tag">Observability</span><span class="tag">Guardrails</span></div>
-        </article>
-        <article class="cap" style="--i:3">
-          <span class="cap-num">/ 04</span>
-          <h3>Retrieval<br/>that actually retrieves.</h3>
-          <p>Most "RAG" projects fail at chunking, scoring, or ranking — not at the model. I can usually spot the broken link in ten minutes of conversation.</p>
-          <div class="tags"><span class="tag">Embeddings</span><span class="tag">Hybrid search</span><span class="tag">Rerankers</span></div>
-        </article>
-        <article class="cap" style="--i:4">
-          <span class="cap-num">/ 05</span>
-          <h3>Eval frameworks<br/>that tell the truth.</h3>
-          <p>If you don't have evals, you don't have a product. Practical, cheap, fast feedback loops that let you ship changes without crossing your fingers.</p>
-          <div class="tags"><span class="tag">Golden sets</span><span class="tag">LLM-as-judge</span><span class="tag">Regression</span></div>
-        </article>
-        <article class="cap" style="--i:5">
-          <span class="cap-num">/ 06</span>
-          <h3>Second opinions<br/>and translation.</h3>
-          <p>You've got a vendor pitch, a contractor's plan, or an internal proposal. I'll read it and tell you, in plain language, what you're actually being sold.</p>
-          <div class="tags"><span class="tag">Reviews</span><span class="tag">Translation</span><span class="tag">Sanity</span></div>
-        </article>
-      </div>
-    </div>
-    <div class="cyl-ctrl">
-      <button class="cyl-btn" id="cyl-prev" aria-label="Previous">
-        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M15 4 L7 12 L15 20" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      </button>
-      <div class="cyl-readout">
-        <span id="cyl-idx">01</span>
-        <span class="sep">/</span>
-        <span>06</span>
-      </div>
-      <button class="cyl-btn" id="cyl-next" aria-label="Next">
-        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 4 L17 12 L9 20" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      </button>
-    </div>
-    <div class="cyl-label" id="cyl-label">LLM SYSTEMS</div>
-    <div class="cyl-dots" id="cyl-dots">
-      <button data-i="0" class="on" aria-label="Card 1"></button>
-      <button data-i="1" aria-label="Card 2"></button>
-      <button data-i="2" aria-label="Card 3"></button>
-      <button data-i="3" aria-label="Card 4"></button>
-      <button data-i="4" aria-label="Card 5"></button>
-      <button data-i="5" aria-label="Card 6"></button>
-    </div>
-  </div>
-</section>
-
-<!-- ============ 03 · Audience ============ -->
-<section class="block" id="audience">
-  <div class="sec-head">
-    <span class="num">03</span><span>Audience</span><span class="rule"></span><span>Who this is for</span>
-  </div>
-  <h2 class="sec-title reveal">Built for <span class="grad">any size of curious.</span></h2>
-  <p class="lede reveal">Size doesn't change whether AI is interesting for you — it only changes the shape of the conversation. Three rough flavours:</p>
-
-  <div class="audience reveal">
-    <div class="aud" style="--w: 30%;">
-      <div class="size">/ Small · 1 – 20</div>
-      <h4>Founders &amp; tiny teams</h4>
-      <p>Figuring out if there's a real product in the AI corner of your idea, or whether the obvious thing has already been built. Usually a one-hour chat is enough.</p>
-      <div class="meter"></div>
-    </div>
-    <div class="aud" style="--w: 60%;">
-      <div class="size">/ Medium · 20 – 500</div>
-      <h4>Scaling companies</h4>
-      <p>You've shipped a couple of LLM features, you're not sure they're good, and you're not sure what to ship next. I can read the room and point at the highest leverage move.</p>
-      <div class="meter"></div>
-    </div>
-    <div class="aud" style="--w: 90%;">
-      <div class="size">/ Large · 500+</div>
-      <h4>Enterprises &amp; orgs</h4>
-      <p>Internal teams, vendors circling, exec pressure to "do something with AI." A clear-eyed outside view — and someone happy to push back politely.</p>
-      <div class="meter"></div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ 04 · Availability ============ -->
-<section class="block" id="availability">
-  <div class="sec-head">
-    <span class="num">04</span><span>Availability</span><span class="rule"></span><span>Read this before emailing</span>
-  </div>
-
-  <div class="avail reveal">
-    <div class="stamp">PLEASE READ</div>
-    <div class="pre">— Important note —</div>
-    <h2>I am <span class="amber">not available for paid work</span>, contracts, or consulting engagements. I am very available for a conversation.</h2>
-    <p>I'm currently employed as an AI specialist at a top-10 New Zealand company, which is a role I love and intend to keep. That means I can't take on client projects, side contracts, or retainers through Superlinear™.</p>
-    <p>What I <em>can</em> do: get on a call, read your pitch, look at your prototype, argue with your vendor's deck — and if you need real hands on the keyboard, point you at someone in the NZ / Aus / global AI community who can actually do it. Often that's the more useful outcome anyway.</p>
-    <p>It's free. It's curiosity-driven.</p>
-  </div>
-</section>
-
-<!-- ============ 05 · CTA ============ -->
-<section class="cta" id="contact">
-  <div class="pre">— Send a signal —</div>
-  <a class="mailto-mega" href="mailto:eaden@superlinear.nz?subject=Hello%20Superlinear" data-cursor="hover" data-text="eaden@superlinear.nz" aria-label="Email eaden at superlinear dot nz">eaden@superlinear.nz</a>
-  <div class="below">
-    <span><b>Free.</b> Always.</span>
-    <span><b>Reply</b> within ~48h</span>
-    <span><b>No</b> sales funnel</span>
-    <span><b>One</b> human · NZ time</span>
-  </div>
-
-  <div class="vcard-block">
-    <div class="vcard-hint">— Or save the card —</div>
-    <button class="vcard" id="vcard-btn" data-cursor="hover" aria-label="Download Eaden McKee's contact card">
-      <div class="vcard-inner">
-        <div class="vcard-face vcard-front">
-          <aside class="vcard-brand">
-            <svg class="vcard-mark" viewBox="0 0 1004 1084.8925" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-              <defs>
-                <linearGradient id="vcardGrad" x1="0" y1="0" x2="0" y2="1">
-                  <stop offset="0%" stop-color="#ffffff"/>
-                  <stop offset="100%" stop-color="oklch(0.85 0.16 220)"/>
-                </linearGradient>
-              </defs>
-              <path fill="url(#vcardGrad)" fill-rule="evenodd" clip-rule="evenodd" d="m 444,113 c 50,-6 100,-5 148,4 -29,83 -83,201 -180,343 -78,115 -185,246 -331,384 -32,-56 -54,-118 -62,-186 -34,-268 157,-512 425,-545 z m 545,548 c -28,216 -199,394 -425,422 -160,20 -312,-40 -415,-149 163,-102 308,-166 430,-207 218,-73 362,-70 410,-66 z m -907,277 826,-622 c 48,68 81,148 92,237 3,27 4,54 4,80 -52,-6 -400,-32 -920,307 z m -80,22 987,-745 C 904,109 787,33 654,0 c -8,53 -89,466 -654,957 z"/>
-            </svg>
-            <div class="vcard-wordmark">SUPERLINEAR<span class="tm">&trade;</span></div>
-            <div class="vcard-tagline">Applied AI · Aotearoa</div>
-          </aside>
-          <div class="vcard-divider" aria-hidden="true"></div>
-          <div class="vcard-info">
-            <div class="vcard-name">Eaden McKee</div>
-            <div class="vcard-role">Founder · Applied AI</div>
-            <div class="vcard-meta">
-              <div class="vc-row"><span class="v">eaden@superlinear.nz</span></div>
-              <div class="vc-row"><span class="v">superlinear.nz</span></div>
-              <div class="vc-row"><span class="v dim">Auckland-NZ</span></div>
-            </div>
-            <div class="vcard-cta">
-              <span class="dl-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 4 V15 M7 11 L12 16 L17 11" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 20 H19" stroke-linecap="round"/></svg>
-              </span>
-              <span>Tap to save · .vcf</span>
-            </div>
-          </div>
-        </div>
-        <div class="vcard-face vcard-back" aria-hidden="true">
-          <div class="vcard-back-mark">
-            <svg viewBox="0 0 1004 1084.8925" xmlns="http://www.w3.org/2000/svg">
-              <path fill="currentColor" fill-rule="evenodd" clip-rule="evenodd" d="m 444,113 c 50,-6 100,-5 148,4 -29,83 -83,201 -180,343 -78,115 -185,246 -331,384 -32,-56 -54,-118 -62,-186 -34,-268 157,-512 425,-545 z m 545,548 c -28,216 -199,394 -425,422 -160,20 -312,-40 -415,-149 163,-102 308,-166 430,-207 218,-73 362,-70 410,-66 z m -907,277 826,-622 c 48,68 81,148 92,237 3,27 4,54 4,80 -52,-6 -400,-32 -920,307 z m -80,22 987,-745 C 904,109 787,33 654,0 c -8,53 -89,466 -654,957 z"/>
-            </svg>
-          </div>
-          <div class="vcard-back-tag">Saved.</div>
-        </div>
-      </div>
-    </button>
-  </div>
-</section>
+</article>
 
 </main>
-
-<!-- ============ Footer ============ -->
-<footer>
-  <div class="foot-row">
-    <div class="left">© <span id="yr"></span> Superlinear · Eaden McKee</div>
-    <div class="center">
-      <span>Press <b style="color:var(--fg);">L</b> to recolour the mark</span>
-      <span class="sep">·</span>
-      <span>Click the logo for a shockwave</span>
-    </div>
-    <div class="right">v 2026.05 · Aotearoa</div>
-  </div>
-  <div class="foot-legal">
-    <span class="reg">®</span>
-    <p>
-      <b>Superlinear®</b> and the Superlinear device <span class="muted">(logo mark above)</span>
-      are registered trademarks of <b>Superlinear</b>, a business registered in New Zealand
-      <span class="muted">·</span> <span class="nzbn">NZBN&nbsp;9429050558483</span>.
-    </p>
-  </div>
-</footer>
-
-<script>
-  document.getElementById('yr').textContent = new Date().getFullYear();
-</script>
-<script src="app.js"></script>
+<footer class="foot"><span>© 2026 Superlinear®</span><span>Auckland, NZ</span><span><a href="/colophon/">colophon</a></span></footer>
+</div>
 </body>
 </html>

@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Loop engineering · Superlinear</title>
+<meta name="description" content="Iterating with a coding agent against a fixed corpus and deterministic checks.">
+<link rel="canonical" href="https://www.superlinear.nz/research/loop-engineering/">
+<meta property="og:title" content="Loop engineering · Superlinear">
+<meta property="og:description" content="Iterating with a coding agent against a fixed corpus and deterministic checks.">
+<meta name="theme-color" content="#dfded9">
+<link rel="icon" href="/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400;1,700&display=swap">
+<link rel="stylesheet" href="/assets/site.css?v=f1469b82">
+</head>
+<body class="in-research">
+<div class="wrap">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="top"><nav class="crumbs" aria-label="Breadcrumb"><a class="mark" href="/" aria-label="Superlinear, home"><svg class="m" viewBox="0 0 1004 1085" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><linearGradient id="mg" x1="0" y1="0" x2="0.2" y2="1"><stop offset="0" class="g1"/><stop offset=".25" class="g2"/><stop offset=".5" class="g3"/><stop offset=".75" class="g4"/><stop offset="1" class="g5"/></linearGradient></defs><path class="base" fill-rule="evenodd" d="m 444,113 c 50,-6 100,-5 148,4 -29,83 -83,201 -180,343 -78,115 -185,246 -331,384 -32,-56 -54,-118 -62,-186 -34,-268 157,-512 425,-545 z m 545,548 c -28,216 -199,394 -425,422 -160,20 -312,-40 -415,-149 163,-102 308,-166 430,-207 218,-73 362,-70 410,-66 z m -907,277 826,-622 c 48,68 81,148 92,237 3,27 4,54 4,80 -52,-6 -400,-32 -920,307 z m -80,22 987,-745 C 904,109 787,33 654,0 c -8,53 -89,466 -654,957 z"/><path class="glow" fill-rule="evenodd" fill="url(#mg)" d="m 444,113 c 50,-6 100,-5 148,4 -29,83 -83,201 -180,343 -78,115 -185,246 -331,384 -32,-56 -54,-118 -62,-186 -34,-268 157,-512 425,-545 z m 545,548 c -28,216 -199,394 -425,422 -160,20 -312,-40 -415,-149 163,-102 308,-166 430,-207 218,-73 362,-70 410,-66 z m -907,277 826,-622 c 48,68 81,148 92,237 3,27 4,54 4,80 -52,-6 -400,-32 -920,307 z m -80,22 987,-745 C 904,109 787,33 654,0 c -8,53 -89,466 -654,957 z"/></svg></a><span class="slash">/</span><a class="home" href="/">superlinear</a><span class="slash">/</span><a class="to-research" href="/research/">research</a><span class="slash">/</span><span aria-current="page">loop engineering</span></nav><nav class="sections" aria-label="Sections"><a href="/about/" class="to-about">about</a><a href="/research/" class="to-research on">research</a><a href="/safety/" class="to-safety">safety</a><a href="/regulation/" class="to-regulation">regulation</a><a href="/glossary/" class="to-glossary">glossary</a><a href="/contact/" class="to-contact">contact</a></nav></header>
+<main id="main">
+<article>
+<h1>Loop engineering</h1><p class="dek">Letting an agent iterate against a deterministic judge.</p><p class="meta">November 2026</p>
+<p>A coding agent gets better about as fast as its feedback loop allows. Waiting on human code review is slow and subjective, whereas a deterministic test suite gives the same answer in seconds every time. When I built <a href="/research/zelm/" class="to-research" title="AI part design on an exact CAD kernel, where every output is checked before it is believed.">Zelm’s</a> geometry kernel, most of the progress came from setting up the judge first — a fixed corpus of cases with known answers and a scorer the agent couldn’t argue with — and letting it loop: change code, run the suite, read the failures, repeat. Its surface-intersection code started at 40 of 119 cases in a public corpus and got to 114 in two days, with the remaining 5 cleanly refused by name and zero wrong answers.</p>
+<figure class="fig"><svg viewBox="0 0 160 110" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path class="s w" d="M96,55 A34,34 0 1 1 91.8,38.7"/><path class="s w" d="M86.8,34.7 L91.8,38.7 L97.8,37.7"/><circle class="f" cx="62" cy="55" r="5"/><path class="s m" d="M96,55 H150"/><path class="s" d="M145,51 L150,55 L145,59"/><text x="104" y="49">exit</text><text x="50" y="103">n ≤ 10</text></svg><figcaption>a loop with an exit</figcaption></figure>
+<p>Three habits kept that loop from going off the rails. First, separate wrong answers from refusals: wrong answers fail the build outright, while refusals are explicitly tracked with reasons, so the agent has no incentive to guess. Second, ratchet every gain by storing the current pass count as a floor (and failing the suite if a listed failure starts passing without being removed from the list, so the tracking file stays accurate). Third, keep everything deterministic down to the output bytes, even across threads, so a diff always means a real change and a flaky test gets treated as a bug. When there isn’t a ground-truth answer, conservation laws help — Zelm’s machining simulator checks that <code>stock - part == material removed + material left - gouges</code>, and if that doesn’t balance, the simulator itself is broken. A <a href="/glossary/golden-set/" class="to-glossary" title="Real inputs with known-good outputs, used to score every change.">golden set</a> is basically the same pattern on a smaller scale.</p>
+
+</article>
+<aside class="after"><p><span class="label">Linked from</span> <a href="/research/lean-proofs/" class="to-research" title="Using Lean 4 and tools like Google&#39;s Anneal to formally verify Rust code with coding agents.">Lean proofs</a><span class="sep"> · </span><a href="/research/the-clone-era/" class="to-research" title="&quot;Clean room&quot; Rust clones of Photoshop and CAD tools, why incumbents struggle to self-disrupt, rewriting libraries, and why AWS is just software.">The Clone Era</a><span class="sep"> · </span><a href="/research/zelm/" class="to-research" title="AI part design on an exact CAD kernel, where every output is checked before it is believed.">Zelm</a></p><p class="pn"><span class="label">research</span> ← <a href="/research/lean-proofs/" class="to-research" title="Using Lean 4 and tools like Google&#39;s Anneal to formally verify Rust code with coding agents.">Lean proofs</a><span class="sep"> · </span><a href="/research/bounded-agents/" class="to-research" title="Putting limits, narrow permissions, and traces around agent loops.">Bounded agents</a> →</p></aside>
+</main>
+<footer class="foot"><span>© 2026 Superlinear®</span><span>Auckland, NZ</span><span><a href="/colophon/">colophon</a></span></footer>
+</div>
+</body>
+</html>

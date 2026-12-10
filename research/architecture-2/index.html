@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Software Architecture 2.0 · Superlinear</title>
+<meta name="description" content="Why small modules, strong static tooling, and fast tests matter more when AI agents work in your repo.">
+<link rel="canonical" href="https://www.superlinear.nz/research/architecture-2/">
+<meta property="og:title" content="Software Architecture 2.0 · Superlinear">
+<meta property="og:description" content="Why small modules, strong static tooling, and fast tests matter more when AI agents work in your repo.">
+<meta name="theme-color" content="#dfded9">
+<link rel="icon" href="/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400;1,700&display=swap">
+<link rel="stylesheet" href="/assets/site.css?v=f1469b82">
+</head>
+<body class="in-research">
+<div class="wrap">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="top"><nav class="crumbs" aria-label="Breadcrumb"><a class="mark" href="/" aria-label="Superlinear, home"><svg class="m" viewBox="0 0 1004 1085" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><linearGradient id="mg" x1="0" y1="0" x2="0.2" y2="1"><stop offset="0" class="g1"/><stop offset=".25" class="g2"/><stop offset=".5" class="g3"/><stop offset=".75" class="g4"/><stop offset="1" class="g5"/></linearGradient></defs><path class="base" fill-rule="evenodd" d="m 444,113 c 50,-6 100,-5 148,4 -29,83 -83,201 -180,343 -78,115 -185,246 -331,384 -32,-56 -54,-118 -62,-186 -34,-268 157,-512 425,-545 z m 545,548 c -28,216 -199,394 -425,422 -160,20 -312,-40 -415,-149 163,-102 308,-166 430,-207 218,-73 362,-70 410,-66 z m -907,277 826,-622 c 48,68 81,148 92,237 3,27 4,54 4,80 -52,-6 -400,-32 -920,307 z m -80,22 987,-745 C 904,109 787,33 654,0 c -8,53 -89,466 -654,957 z"/><path class="glow" fill-rule="evenodd" fill="url(#mg)" d="m 444,113 c 50,-6 100,-5 148,4 -29,83 -83,201 -180,343 -78,115 -185,246 -331,384 -32,-56 -54,-118 -62,-186 -34,-268 157,-512 425,-545 z m 545,548 c -28,216 -199,394 -425,422 -160,20 -312,-40 -415,-149 163,-102 308,-166 430,-207 218,-73 362,-70 410,-66 z m -907,277 826,-622 c 48,68 81,148 92,237 3,27 4,54 4,80 -52,-6 -400,-32 -920,307 z m -80,22 987,-745 C 904,109 787,33 654,0 c -8,53 -89,466 -654,957 z"/></svg></a><span class="slash">/</span><a class="home" href="/">superlinear</a><span class="slash">/</span><a class="to-research" href="/research/">research</a><span class="slash">/</span><span aria-current="page">architecture 2.0</span></nav><nav class="sections" aria-label="Sections"><a href="/about/" class="to-about">about</a><a href="/research/" class="to-research on">research</a><a href="/safety/" class="to-safety">safety</a><a href="/regulation/" class="to-regulation">regulation</a><a href="/glossary/" class="to-glossary">glossary</a><a href="/contact/" class="to-contact">contact</a></nav></header>
+<main id="main">
+<article>
+<h1>Software Architecture 2.0</h1><p class="dek">Structuring codebases for human developers and coding agents together.</p><p class="meta">March 2025</p>
+<p>Early in my career, an engineering leader gave me advice that stuck:</p>
+<blockquote><p>Your first job is to write code I can understand. Your second job is to write code that works.</p></blockquote>
+<p>Most software architecture practices were shaped around that idea — keeping code readable and manageable for human teammates. That hasn’t gone away, but code now gets read and edited by coding <a href="/glossary/agent/" class="to-glossary" title="A loop in which a model chooses tool calls until a goal is met.">agents</a> as well, and they fail in different ways from people.</p>
+<h2>Why monoliths trip agents up</h2>
+<p>Even as <a href="/glossary/context-window/" class="to-glossary" title="The text a model can attend to at once.">context windows</a> have grown, models still lose track of details as a session fills up. <a href="https://github.com/gkamradt/LLMTest_NeedleInAHaystack" class="ext" rel="noopener">Needle-in-a-haystack tests</a> show accuracy dropping well before the hard token limit, and real engineering work is much harder than retrieving a single fact. You need the surrounding code, the design intent, API quirks, and the unwritten history of why something was built a certain way.</p>
+<p>In a large, tangled codebase, that turns into familiar problems:</p>
+<ul class="list" role="list"><li><strong>Duplicate implementations.</strong> Without seeing the whole repo, an agent will happily write a fresh helper for something that already exists three folders away.</li><li><strong>Subtle drift.</strong> Missing a convention or edge case from elsewhere in the system leads to code that looks plausible in isolation and breaks assumptions downstream.</li><li><strong>Hidden side effects.</strong> In systems full of implicit coupling, a local edit in one file can silently break behaviour somewhere the agent never opened.</li></ul>
+<h2>What helps</h2>
+<p><strong>Smaller, isolated modules.</strong> If a module and its tests can comfortably fit in context together, an agent can reason about it without guessing. Patterns like <a href="https://en.wikipedia.org/wiki/Hexagonal_architecture_%28software%29" class="ext" rel="noopener">hexagonal architecture</a> and bounded contexts already push in this direction — clear boundaries, explicit interfaces, and minimal shared state.</p>
+<p><strong>Languages with strong static tooling.</strong> Type checkers, linters, and good language servers (TypeScript, Rust, Go, Elixir, and similar) used to be a nice quality-of-life choice. With coding agents in the loop, they pull a lot more weight. Fast compiler errors and type signatures give an agent immediate ground truth instead of leaving it to guess how a dynamic object is shaped.</p>
+<p><strong>Fast test suites.</strong> Generated code often misses on the first pass. When unit and integration tests run in seconds, the agent can run them, read the failure, and fix its own mistake before a human even looks at the diff.</p>
+<h2>Rethinking rewrites</h2>
+<p><a href="https://www.joelonsoftware.com/2000/04/06/things-you-should-never-do-part-i/" class="ext" rel="noopener">Joel Spolsky</a> famously called rewriting a codebase from scratch the single worst strategic mistake a software company can make, and for 25 years that was mostly right.</p>
+<p>The math is shifting a bit now. Not for a big-bang rewrite, which still carries all the usual risks of losing years of bug fixes, but for gradual re-architecture — peeling domains out of a monolith into smaller modules with hard boundaries and fast tests, using agents to help do the grunt work. If cleaning up a messy boundary means both your team and your tooling can move faster on it for the next few years, the trade-off starts to look much more reasonable.</p>
+<p><em>Follow-up (December 2026):</em> <a href="/research/the-clone-era/" class="to-research" title="&quot;Clean room&quot; Rust clones of Photoshop and CAD tools, why incumbents struggle to self-disrupt, rewriting libraries, and why AWS is just software.">The Clone Era</a> — on how those Rust rewrites actually played out, rewriting libraries, and why cloud is next.</p>
+
+</article>
+<aside class="after"><p><span class="label">Linked from</span> <a href="/glossary/context-window/" class="to-glossary" title="The text a model can attend to at once.">Context window</a><span class="sep"> · </span><a href="/research/the-clone-era/" class="to-research" title="&quot;Clean room&quot; Rust clones of Photoshop and CAD tools, why incumbents struggle to self-disrupt, rewriting libraries, and why AWS is just software.">The Clone Era</a></p><p class="pn"><span class="label">research</span> ← <a href="/research/zelm/" class="to-research" title="AI part design on an exact CAD kernel, where every output is checked before it is believed.">Zelm</a><span class="sep"> · </span><a href="/research/the-clone-era/" class="to-research" title="&quot;Clean room&quot; Rust clones of Photoshop and CAD tools, why incumbents struggle to self-disrupt, rewriting libraries, and why AWS is just software.">The Clone Era</a> →</p></aside>
+</main>
+<footer class="foot"><span>© 2026 Superlinear®</span><span>Auckland, NZ</span><span><a href="/colophon/">colophon</a></span></footer>
+</div>
+</body>
+</html>

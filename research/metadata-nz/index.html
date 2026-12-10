@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>metadata.nz · Superlinear</title>
+<meta name="description" content="An independent metadata catalogue of nearly 80,000 New Zealand open datasets, with a read-only MCP server.">
+<link rel="canonical" href="https://www.superlinear.nz/research/metadata-nz/">
+<meta property="og:title" content="metadata.nz · Superlinear">
+<meta property="og:description" content="An independent metadata catalogue of nearly 80,000 New Zealand open datasets, with a read-only MCP server.">
+<meta name="theme-color" content="#dfded9">
+<link rel="icon" href="/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400;1,700&display=swap">
+<link rel="stylesheet" href="/assets/site.css?v=f1469b82">
+</head>
+<body class="in-research">
+<div class="wrap">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="top"><nav class="crumbs" aria-label="Breadcrumb"><a class="mark" href="/" aria-label="Superlinear, home"><svg class="m" viewBox="0 0 1004 1085" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><linearGradient id="mg" x1="0" y1="0" x2="0.2" y2="1"><stop offset="0" class="g1"/><stop offset=".25" class="g2"/><stop offset=".5" class="g3"/><stop offset=".75" class="g4"/><stop offset="1" class="g5"/></linearGradient></defs><path class="base" fill-rule="evenodd" d="m 444,113 c 50,-6 100,-5 148,4 -29,83 -83,201 -180,343 -78,115 -185,246 -331,384 -32,-56 -54,-118 -62,-186 -34,-268 157,-512 425,-545 z m 545,548 c -28,216 -199,394 -425,422 -160,20 -312,-40 -415,-149 163,-102 308,-166 430,-207 218,-73 362,-70 410,-66 z m -907,277 826,-622 c 48,68 81,148 92,237 3,27 4,54 4,80 -52,-6 -400,-32 -920,307 z m -80,22 987,-745 C 904,109 787,33 654,0 c -8,53 -89,466 -654,957 z"/><path class="glow" fill-rule="evenodd" fill="url(#mg)" d="m 444,113 c 50,-6 100,-5 148,4 -29,83 -83,201 -180,343 -78,115 -185,246 -331,384 -32,-56 -54,-118 -62,-186 -34,-268 157,-512 425,-545 z m 545,548 c -28,216 -199,394 -425,422 -160,20 -312,-40 -415,-149 163,-102 308,-166 430,-207 218,-73 362,-70 410,-66 z m -907,277 826,-622 c 48,68 81,148 92,237 3,27 4,54 4,80 -52,-6 -400,-32 -920,307 z m -80,22 987,-745 C 904,109 787,33 654,0 c -8,53 -89,466 -654,957 z"/></svg></a><span class="slash">/</span><a class="home" href="/">superlinear</a><span class="slash">/</span><a class="to-research" href="/research/">research</a><span class="slash">/</span><span aria-current="page">metadata.nz</span></nav><nav class="sections" aria-label="Sections"><a href="/about/" class="to-about">about</a><a href="/research/" class="to-research on">research</a><a href="/safety/" class="to-safety">safety</a><a href="/regulation/" class="to-regulation">regulation</a><a href="/glossary/" class="to-glossary">glossary</a><a href="/contact/" class="to-contact">contact</a></nav></header>
+<main id="main">
+<article>
+<h1>metadata.nz</h1><p class="dek">Making New Zealand’s open data searchable for people and agents.</p><p class="meta">December 2026</p>
+<p><a href="https://www.metadata.nz" class="ext" rel="noopener">metadata.nz</a> is an independent catalogue of New Zealand open data I built so both people and coding <a href="/glossary/agent/" class="to-glossary" title="A loop in which a model chooses tool calls until a goal is met.">agents</a> can find public datasets without hunting through dozens of separate council and agency portals. It indexes roughly 80,000 datasets harvested from 194 portals — including <code>data.govt.nz</code>, LINZ, GNS Science, Stats NZ, university repositories, and regional council ArcGIS and Hilltop monitoring servers.</p>
+<p>It stores metadata only; the actual files stay on each publisher’s site. Every record is normalised into an OpenMetadata entity covering the description, columns and types, spatial extent and coordinate system, feature count, access formats, and a machine-readable download plan (for example, how to page through an ArcGIS feature service or fetch a file directly with the <code>mdnz</code> CLI).</p>
+<p>Licensing is treated conservatively rather than guessed. Each dataset is sorted into <code>open</code> (around 39,000 records under recognised licences like CC-BY-4.0 or CC-BY-3.0-NZ), <code>restricted</code> (non-commercial or no-derivatives), or <code>unknown</code> — where a publisher hasn’t stated a licence or uses an unrecognised one, which is explicitly flagged to treat as all rights reserved.</p>
+<h2>Connecting an agent</h2>
+<p>Alongside the web search and map view, there is a read-only HTTP MCP server at <code>https://www.metadata.nz/mcp</code> with no API key or sign-up required:</p>
+<pre><code>claude mcp add --transport http metadata-nz https://www.metadata.nz/mcp</code></pre>
+<p>It exposes three <a href="/glossary/tool-use/" class="to-glossary" title="A model calling functions by emitting structured requests.">tools</a>: <code>search_datasets</code> (full-text search combined with publisher, portal, licence, format, geometry, or WGS84 bounding-box filters), <code>get_dataset</code> (columns, attribution requirements, access URLs, and the download plan), and <code>list_filter_values</code> (valid filter values with dataset counts, so an agent doesn’t have to guess exact publisher names).</p>
+
+</article>
+<aside class="after"><p><span class="label">Linked from</span> <a href="/about/" class="to-site" title="About the author.">Eaden McKee</a><span class="sep"> · </span><a href="/" class="to-site" title="Notes and projects on building with large language models, AI safety, and New Zealand regulation, by Eaden McKee in Auckland.">Superlinear</a></p><p class="pn"><span class="label">research</span> ← <a href="/research/recall-before-reasoning/" class="to-research" title="Why most RAG failures happen in retrieval before the model ever runs.">Recall before reasoning</a><span class="sep"> · </span><a href="/research/rmrfbench/" class="to-research" title="A benchmark of how often an AI agent with a root shell destroys the server on a routine deletion task.">RMRFBench</a> →</p></aside>
+</main>
+<footer class="foot"><span>© 2026 Superlinear®</span><span>Auckland, NZ</span><span><a href="/colophon/">colophon</a></span></footer>
+</div>
+</body>
+</html>
