@@ -1,7 +1,7 @@
 ---
 title: Rewrites all the way down
 dek: Apps, libraries, and why cloud infrastructure is next.
-description: A follow-up to Software Architecture 2.0 on "clean room" Rust clones, rewriting libraries into concrete code, Lean proofs, and what it means for cloud services.
+description: A follow-up to Software Architecture 2.0 on Rust clones, rewriting libraries into concrete code, Lean proofs, and what it means for cloud services.
 date: December 2026
 crumb: rewrites all the way down
 order: 3
@@ -12,7 +12,7 @@ It flipped faster than I expected.
 
 ## The clones arrived, mostly in Rust
 
-Over the last few months of 2026, a wave of open-source, "clean room" clones started showing up for software categories people assumed were untouchable.
+Over the last few months of 2026, a wave of open-source clones started showing up for software categories people assumed were untouchable.
 
 On the creative side, [PhotoCraft](https://github.com/storytold/photocraft) and the wider [ArtCraft](https://github.com/storytold) suite set out to build native Rust replacements for Photoshop, Illustrator, Premiere, and Lightroom using parallel coding agents. One nice detail from PhotoCraft is how it used the composite preview images already embedded inside PSD files as an automated answer key to check its own rendering, using the same deterministic [[loop-engineering|feedback-loop]] pattern that makes agent-written code actually work.
 
@@ -42,4 +42,4 @@ Of course AWS isn't *literally* only code. You are also paying for data centres,
 
 Still, cloud vendors have been called the "merchants of complexity", and a big chunk of what companies pay hyperscalers for isn't raw compute or reliability alone. It's the sprawling, multi-tenant managed software sitting on top of commodity machines: object stores, queues, key-value databases, IAM, schedulers, and control planes built to cover every customer's edge cases. As a16z laid out in [The Cost of Cloud, a Trillion Dollar Paradox](https://a16z.com/the-cost-of-cloud-a-trillion-dollar-paradox/), once workloads steady out, that markup becomes a permanent drag on gross margins. AWS itself runs at roughly 35% to 39% operating margins, and when 37signals moved its compute and managed services off AWS into colocation, hardware, power, and bandwidth came to roughly $850,000 a year against a $2.3 million cloud bill.
 
-Just as teams are starting to replace generic third-party libraries with small, concrete implementations of the exact behaviour they need, the same logic applies to infrastructure. You rarely need all of SQS, DynamoDB, or a hyperscaler control plane; you need the specific queue, store, or routing layer your own workload actually uses. When those pieces can be built concretely in Rust and hammered against conformance test suites and [[lean-proofs|Lean proofs]] (with tools like Google's [Anneal](https://github.com/google/anneal)), renting someone else's complexity stops being the only way to get reliability. Most of what you're renting from the cloud is just software.
+Just as teams are starting to replace generic third-party libraries with small, concrete implementations of the exact behaviour they need, the same logic applies to infrastructure. You rarely need all of SQS, DynamoDB, or a hyperscaler control plane; you need the specific queue, store, or routing layer your own workload actually uses. When those pieces can be built concretely in Rust and hammered against conformance test suites, and increasingly backed by [[lean-proofs|Lean proofs]] (still an active area of research, with early tools like Google's [Anneal](https://github.com/google/anneal) showing where it is heading), renting someone else's complexity stops being the only way to get reliability. Most of what you're renting from the cloud is just software.
